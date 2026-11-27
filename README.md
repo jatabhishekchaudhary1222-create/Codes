@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0412-fizz-buzz) |
+| [0567-permutation-in-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0567-permutation-in-string) |
 | [1331-rank-transform-of-an-array](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -191,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0027-remove-element) |
 | [0141-linked-list-cycle](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0283-move-zeroes) |
+| [0567-permutation-in-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0905-sort-array-by-parity) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/3867-sum-of-gcd-of-formed-pairs) |
