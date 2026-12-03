@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0007-reverse-integer) |
 | [0089-gray-code](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0089-gray-code) |
 | [0171-excel-sheet-column-number](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0171-excel-sheet-column-number) |
+| [0202-happy-number](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0202-happy-number) |
 | [0326-power-of-three](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0412-fizz-buzz) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0387-first-unique-character-in-a-string) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0027-remove-element) |
 | [0141-linked-list-cycle](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0567-permutation-in-string) |
@@ -276,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/0202-happy-number) |
 ## Backtracking
 |  |
 | ------- |
