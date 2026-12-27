@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/jatabhishekchaudhary1222-create/Codes/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
